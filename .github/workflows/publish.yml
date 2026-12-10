@@ -1,0 +1,29 @@
+# Joins the installer parts (GitHub limits files to 100 MB) and publishes them as a release,
+# so the download link below always gives the newest installer.
+name: Publish installer
+on:
+  push:
+    paths: ["installer/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join and check
+        run: |
+          cat installer/iSkala-Time-Tracking-Setup.exe.part* > iSkala-Time-Tracking-Setup.exe
+          echo "$(cat installer/sha256.txt)  iSkala-Time-Tracking-Setup.exe" | sha256sum -c -
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(cat installer/version.txt)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" iSkala-Time-Tracking-Setup.exe --clobber
+          else
+            gh release create "$tag" iSkala-Time-Tracking-Setup.exe --latest --title "iSkala Time Tracking $(cat installer/version.txt)" \
+              --notes "Windows installer for the iSkala Time Tracking desktop app."
+          fi
