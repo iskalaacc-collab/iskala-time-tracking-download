@@ -3,7 +3,7 @@
 | Your computer | Download |
 |---|---|
 | **Windows** | [⬇ Download for Windows](https://github.com/iskalaacc-collab/iskala-time-tracking-download/releases/latest/download/iSkala-Time-Tracking-Setup.exe) |
-| **Mac** (any Mac: Apple chip or Intel) | [⬇ Download for Mac](https://github.com/iskalaacc-collab/iskala-time-tracking-download/releases/latest/download/iSkala-Time-Tracking.dmg) |
+| **Mac** (any Mac: Apple chip or Intel, macOS 12 Monterey or newer) | [⬇ Download for Mac](https://github.com/iskalaacc-collab/iskala-time-tracking-download/releases/latest/download/iSkala-Time-Tracking.dmg) |
 
 ---
 
