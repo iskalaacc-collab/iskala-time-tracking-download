@@ -1,7 +1,7 @@
-version: 1.1.8
+version: 1.1.9
 files:
   - url: iSkala-Time-Tracking-Setup.exe
-    sha512: 43/Cb4++9xfpHm6rc9EizMfs0ztK/zVEWFk9FHTR4cnU5ovK7CjVIAC6LlswcdZIf7pod7jZuSGhHwjaCmyVWg==
+    sha512: rJW1w6iIDm1atyq9qiZfXK1QQ9aZy52fJIRo2CxPtaNdEKaeHxCl6T10VdhQMh8W6PE5VkwzE7Iaka/WrXdKHQ==
 path: iSkala-Time-Tracking-Setup.exe
-sha512: 43/Cb4++9xfpHm6rc9EizMfs0ztK/zVEWFk9FHTR4cnU5ovK7CjVIAC6LlswcdZIf7pod7jZuSGhHwjaCmyVWg==
-releaseDate: '2026-12-22T12:16:22.241Z'
+sha512: rJW1w6iIDm1atyq9qiZfXK1QQ9aZy52fJIRo2CxPtaNdEKaeHxCl6T10VdhQMh8W6PE5VkwzE7Iaka/WrXdKHQ==
+releaseDate: '2026-12-22T13:10:49.736Z'
