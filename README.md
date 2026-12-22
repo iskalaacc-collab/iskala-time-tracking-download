@@ -22,7 +22,8 @@ You can close the window: the app keeps running as a small purple clock icon nex
 
 Next time, open **iSkala Time Tracking** from the Start menu or the desktop icon.
 
-**Updating from an older version?** Just download and run the new installer. Your sign-in is kept.
+**Updating:** from version 1.1.8 the app updates itself. It waits until you clock out, then closes and reopens by itself in a few seconds.
+If you have an older version, download and run the new installer once. Your sign-in is kept.
 
 ---
 
